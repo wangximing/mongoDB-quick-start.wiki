@@ -1,1 +1,2 @@
-[mongoDB](https://github.com/wangximing/mongoDB-quick-start)
+- [mongoDB](https://github.com/wangximing/mongoDB-quick-start)
+- [filghtJS chat-app example](http://blog.stefanritter.com/post/81767869139/building-a-chat-app-with-flight-part-1)
